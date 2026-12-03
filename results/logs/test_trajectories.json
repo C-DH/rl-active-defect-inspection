@@ -1,0 +1,9561 @@
+{
+  "ddqn_v1_lam0.05_seed42": [
+    {
+      "sample_index": 42,
+      "sample_id": "ksdd2_test_20042",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 56,
+      "sample_id": "ksdd2_test_20056",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 68,
+      "sample_id": "ksdd2_test_20068",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 84,
+      "sample_id": "ksdd2_test_20084",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 95,
+      "sample_id": "ksdd2_test_20095",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 99,
+      "sample_id": "ksdd2_test_20099",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 117,
+      "sample_id": "ksdd2_test_20117",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 118,
+      "sample_id": "ksdd2_test_20118",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 121,
+      "sample_id": "ksdd2_test_20121",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 125,
+      "sample_id": "ksdd2_test_20125",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 129,
+      "sample_id": "ksdd2_test_20129",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 130,
+      "sample_id": "ksdd2_test_20130",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 139,
+      "sample_id": "ksdd2_test_20139",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 141,
+      "sample_id": "ksdd2_test_20141",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 142,
+      "sample_id": "ksdd2_test_20142",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 155,
+      "sample_id": "ksdd2_test_20155",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 158,
+      "sample_id": "ksdd2_test_20158",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 159,
+      "sample_id": "ksdd2_test_20159",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 172,
+      "sample_id": "ksdd2_test_20172",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 175,
+      "sample_id": "ksdd2_test_20175",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 177,
+      "sample_id": "ksdd2_test_20177",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 190,
+      "sample_id": "ksdd2_test_20190",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 193,
+      "sample_id": "ksdd2_test_20193",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 204,
+      "sample_id": "ksdd2_test_20204",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 209,
+      "sample_id": "ksdd2_test_20209",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 6,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 217,
+      "sample_id": "ksdd2_test_20217",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 228,
+      "sample_id": "ksdd2_test_20228",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 231,
+      "sample_id": "ksdd2_test_20231",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 236,
+      "sample_id": "ksdd2_test_20236",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 246,
+      "sample_id": "ksdd2_test_20246",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 259,
+      "sample_id": "ksdd2_test_20259",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 264,
+      "sample_id": "ksdd2_test_20264",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 275,
+      "sample_id": "ksdd2_test_20275",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 281,
+      "sample_id": "ksdd2_test_20281",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 295,
+      "sample_id": "ksdd2_test_20295",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 297,
+      "sample_id": "ksdd2_test_20297",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 319,
+      "sample_id": "ksdd2_test_20319",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 334,
+      "sample_id": "ksdd2_test_20334",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 378,
+      "sample_id": "ksdd2_test_20378",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 392,
+      "sample_id": "ksdd2_test_20392",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 403,
+      "sample_id": "ksdd2_test_20403",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 416,
+      "sample_id": "ksdd2_test_20416",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 426,
+      "sample_id": "ksdd2_test_20426",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 428,
+      "sample_id": "ksdd2_test_20428",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 434,
+      "sample_id": "ksdd2_test_20434",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 439,
+      "sample_id": "ksdd2_test_20439",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 452,
+      "sample_id": "ksdd2_test_20452",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 457,
+      "sample_id": "ksdd2_test_20457",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 465,
+      "sample_id": "ksdd2_test_20465",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 486,
+      "sample_id": "ksdd2_test_20486",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 487,
+      "sample_id": "ksdd2_test_20487",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 502,
+      "sample_id": "ksdd2_test_20502",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 5,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 517,
+      "sample_id": "ksdd2_test_20517",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 523,
+      "sample_id": "ksdd2_test_20523",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 535,
+      "sample_id": "ksdd2_test_20535",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 543,
+      "sample_id": "ksdd2_test_20543",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 544,
+      "sample_id": "ksdd2_test_20544",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 546,
+      "sample_id": "ksdd2_test_20546",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 7,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 561,
+      "sample_id": "ksdd2_test_20561",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 564,
+      "sample_id": "ksdd2_test_20564",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 587,
+      "sample_id": "ksdd2_test_20587",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 599,
+      "sample_id": "ksdd2_test_20599",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 600,
+      "sample_id": "ksdd2_test_20600",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 624,
+      "sample_id": "ksdd2_test_20624",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 625,
+      "sample_id": "ksdd2_test_20625",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 632,
+      "sample_id": "ksdd2_test_20632",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 640,
+      "sample_id": "ksdd2_test_20640",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 646,
+      "sample_id": "ksdd2_test_20646",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 660,
+      "sample_id": "ksdd2_test_20660",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 665,
+      "sample_id": "ksdd2_test_20665",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 667,
+      "sample_id": "ksdd2_test_20667",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 669,
+      "sample_id": "ksdd2_test_20669",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 671,
+      "sample_id": "ksdd2_test_20671",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 672,
+      "sample_id": "ksdd2_test_20672",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 682,
+      "sample_id": "ksdd2_test_20682",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 685,
+      "sample_id": "ksdd2_test_20685",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 724,
+      "sample_id": "ksdd2_test_20724",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 738,
+      "sample_id": "ksdd2_test_20738",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 744,
+      "sample_id": "ksdd2_test_20744",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 747,
+      "sample_id": "ksdd2_test_20747",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 754,
+      "sample_id": "ksdd2_test_20754",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 765,
+      "sample_id": "ksdd2_test_20765",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 772,
+      "sample_id": "ksdd2_test_20772",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 784,
+      "sample_id": "ksdd2_test_20784",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 785,
+      "sample_id": "ksdd2_test_20785",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 801,
+      "sample_id": "ksdd2_test_20801",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 804,
+      "sample_id": "ksdd2_test_20804",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 816,
+      "sample_id": "ksdd2_test_20816",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 821,
+      "sample_id": "ksdd2_test_20821",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 827,
+      "sample_id": "ksdd2_test_20827",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 829,
+      "sample_id": "ksdd2_test_20829",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 834,
+      "sample_id": "ksdd2_test_20834",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 848,
+      "sample_id": "ksdd2_test_20848",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 857,
+      "sample_id": "ksdd2_test_20857",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 870,
+      "sample_id": "ksdd2_test_20870",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 881,
+      "sample_id": "ksdd2_test_20881",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 882,
+      "sample_id": "ksdd2_test_20882",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 884,
+      "sample_id": "ksdd2_test_20884",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 891,
+      "sample_id": "ksdd2_test_20891",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 892,
+      "sample_id": "ksdd2_test_20892",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 895,
+      "sample_id": "ksdd2_test_20895",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 902,
+      "sample_id": "ksdd2_test_20902",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 912,
+      "sample_id": "ksdd2_test_20912",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 922,
+      "sample_id": "ksdd2_test_20922",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 941,
+      "sample_id": "ksdd2_test_20941",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 942,
+      "sample_id": "ksdd2_test_20942",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 952,
+      "sample_id": "ksdd2_test_20952",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 6,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 956,
+      "sample_id": "ksdd2_test_20956",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 959,
+      "sample_id": "ksdd2_test_20959",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 969,
+      "sample_id": "ksdd2_test_20969",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    }
+  ],
+  "ddqn_tuned_lam0.03_seed42": [
+    {
+      "sample_index": 42,
+      "sample_id": "ksdd2_test_20042",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 56,
+      "sample_id": "ksdd2_test_20056",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 68,
+      "sample_id": "ksdd2_test_20068",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 84,
+      "sample_id": "ksdd2_test_20084",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 95,
+      "sample_id": "ksdd2_test_20095",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 99,
+      "sample_id": "ksdd2_test_20099",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 6,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 117,
+      "sample_id": "ksdd2_test_20117",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 118,
+      "sample_id": "ksdd2_test_20118",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 121,
+      "sample_id": "ksdd2_test_20121",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 125,
+      "sample_id": "ksdd2_test_20125",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 129,
+      "sample_id": "ksdd2_test_20129",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 130,
+      "sample_id": "ksdd2_test_20130",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 139,
+      "sample_id": "ksdd2_test_20139",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 141,
+      "sample_id": "ksdd2_test_20141",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 142,
+      "sample_id": "ksdd2_test_20142",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 155,
+      "sample_id": "ksdd2_test_20155",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 158,
+      "sample_id": "ksdd2_test_20158",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 159,
+      "sample_id": "ksdd2_test_20159",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 172,
+      "sample_id": "ksdd2_test_20172",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 175,
+      "sample_id": "ksdd2_test_20175",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 177,
+      "sample_id": "ksdd2_test_20177",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 190,
+      "sample_id": "ksdd2_test_20190",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 193,
+      "sample_id": "ksdd2_test_20193",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 204,
+      "sample_id": "ksdd2_test_20204",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 209,
+      "sample_id": "ksdd2_test_20209",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 217,
+      "sample_id": "ksdd2_test_20217",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 228,
+      "sample_id": "ksdd2_test_20228",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 231,
+      "sample_id": "ksdd2_test_20231",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 236,
+      "sample_id": "ksdd2_test_20236",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 246,
+      "sample_id": "ksdd2_test_20246",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 259,
+      "sample_id": "ksdd2_test_20259",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 264,
+      "sample_id": "ksdd2_test_20264",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 275,
+      "sample_id": "ksdd2_test_20275",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 281,
+      "sample_id": "ksdd2_test_20281",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 295,
+      "sample_id": "ksdd2_test_20295",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 297,
+      "sample_id": "ksdd2_test_20297",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 319,
+      "sample_id": "ksdd2_test_20319",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 334,
+      "sample_id": "ksdd2_test_20334",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 378,
+      "sample_id": "ksdd2_test_20378",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 392,
+      "sample_id": "ksdd2_test_20392",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 403,
+      "sample_id": "ksdd2_test_20403",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 416,
+      "sample_id": "ksdd2_test_20416",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 426,
+      "sample_id": "ksdd2_test_20426",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 428,
+      "sample_id": "ksdd2_test_20428",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 434,
+      "sample_id": "ksdd2_test_20434",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 439,
+      "sample_id": "ksdd2_test_20439",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 452,
+      "sample_id": "ksdd2_test_20452",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 457,
+      "sample_id": "ksdd2_test_20457",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 465,
+      "sample_id": "ksdd2_test_20465",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 6,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 486,
+      "sample_id": "ksdd2_test_20486",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 487,
+      "sample_id": "ksdd2_test_20487",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 502,
+      "sample_id": "ksdd2_test_20502",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 517,
+      "sample_id": "ksdd2_test_20517",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 523,
+      "sample_id": "ksdd2_test_20523",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 535,
+      "sample_id": "ksdd2_test_20535",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 543,
+      "sample_id": "ksdd2_test_20543",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 544,
+      "sample_id": "ksdd2_test_20544",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 546,
+      "sample_id": "ksdd2_test_20546",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 561,
+      "sample_id": "ksdd2_test_20561",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 564,
+      "sample_id": "ksdd2_test_20564",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 587,
+      "sample_id": "ksdd2_test_20587",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 599,
+      "sample_id": "ksdd2_test_20599",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 600,
+      "sample_id": "ksdd2_test_20600",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 624,
+      "sample_id": "ksdd2_test_20624",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 625,
+      "sample_id": "ksdd2_test_20625",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 632,
+      "sample_id": "ksdd2_test_20632",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 640,
+      "sample_id": "ksdd2_test_20640",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 646,
+      "sample_id": "ksdd2_test_20646",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 660,
+      "sample_id": "ksdd2_test_20660",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 665,
+      "sample_id": "ksdd2_test_20665",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 667,
+      "sample_id": "ksdd2_test_20667",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 669,
+      "sample_id": "ksdd2_test_20669",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 671,
+      "sample_id": "ksdd2_test_20671",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 672,
+      "sample_id": "ksdd2_test_20672",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 682,
+      "sample_id": "ksdd2_test_20682",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 685,
+      "sample_id": "ksdd2_test_20685",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 724,
+      "sample_id": "ksdd2_test_20724",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 738,
+      "sample_id": "ksdd2_test_20738",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 744,
+      "sample_id": "ksdd2_test_20744",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 747,
+      "sample_id": "ksdd2_test_20747",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 754,
+      "sample_id": "ksdd2_test_20754",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 765,
+      "sample_id": "ksdd2_test_20765",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 772,
+      "sample_id": "ksdd2_test_20772",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 784,
+      "sample_id": "ksdd2_test_20784",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 785,
+      "sample_id": "ksdd2_test_20785",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 801,
+      "sample_id": "ksdd2_test_20801",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 804,
+      "sample_id": "ksdd2_test_20804",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 816,
+      "sample_id": "ksdd2_test_20816",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 821,
+      "sample_id": "ksdd2_test_20821",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 827,
+      "sample_id": "ksdd2_test_20827",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 829,
+      "sample_id": "ksdd2_test_20829",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 834,
+      "sample_id": "ksdd2_test_20834",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 848,
+      "sample_id": "ksdd2_test_20848",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 857,
+      "sample_id": "ksdd2_test_20857",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 870,
+      "sample_id": "ksdd2_test_20870",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 881,
+      "sample_id": "ksdd2_test_20881",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 882,
+      "sample_id": "ksdd2_test_20882",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 884,
+      "sample_id": "ksdd2_test_20884",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 891,
+      "sample_id": "ksdd2_test_20891",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 892,
+      "sample_id": "ksdd2_test_20892",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 895,
+      "sample_id": "ksdd2_test_20895",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 902,
+      "sample_id": "ksdd2_test_20902",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 912,
+      "sample_id": "ksdd2_test_20912",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 922,
+      "sample_id": "ksdd2_test_20922",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 941,
+      "sample_id": "ksdd2_test_20941",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 942,
+      "sample_id": "ksdd2_test_20942",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 952,
+      "sample_id": "ksdd2_test_20952",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 956,
+      "sample_id": "ksdd2_test_20956",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 959,
+      "sample_id": "ksdd2_test_20959",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 969,
+      "sample_id": "ksdd2_test_20969",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    }
+  ],
+  "ddqn_tuned_lam0.05_seed42": [
+    {
+      "sample_index": 42,
+      "sample_id": "ksdd2_test_20042",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 56,
+      "sample_id": "ksdd2_test_20056",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 68,
+      "sample_id": "ksdd2_test_20068",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 84,
+      "sample_id": "ksdd2_test_20084",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 95,
+      "sample_id": "ksdd2_test_20095",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 99,
+      "sample_id": "ksdd2_test_20099",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 117,
+      "sample_id": "ksdd2_test_20117",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 118,
+      "sample_id": "ksdd2_test_20118",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 121,
+      "sample_id": "ksdd2_test_20121",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 125,
+      "sample_id": "ksdd2_test_20125",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 129,
+      "sample_id": "ksdd2_test_20129",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 130,
+      "sample_id": "ksdd2_test_20130",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 139,
+      "sample_id": "ksdd2_test_20139",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 5,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 141,
+      "sample_id": "ksdd2_test_20141",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 142,
+      "sample_id": "ksdd2_test_20142",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 155,
+      "sample_id": "ksdd2_test_20155",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 158,
+      "sample_id": "ksdd2_test_20158",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 159,
+      "sample_id": "ksdd2_test_20159",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 172,
+      "sample_id": "ksdd2_test_20172",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 175,
+      "sample_id": "ksdd2_test_20175",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 177,
+      "sample_id": "ksdd2_test_20177",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 190,
+      "sample_id": "ksdd2_test_20190",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 193,
+      "sample_id": "ksdd2_test_20193",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 204,
+      "sample_id": "ksdd2_test_20204",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          7,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 209,
+      "sample_id": "ksdd2_test_20209",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 217,
+      "sample_id": "ksdd2_test_20217",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 228,
+      "sample_id": "ksdd2_test_20228",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 231,
+      "sample_id": "ksdd2_test_20231",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 236,
+      "sample_id": "ksdd2_test_20236",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 246,
+      "sample_id": "ksdd2_test_20246",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 259,
+      "sample_id": "ksdd2_test_20259",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 264,
+      "sample_id": "ksdd2_test_20264",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 275,
+      "sample_id": "ksdd2_test_20275",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 281,
+      "sample_id": "ksdd2_test_20281",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 295,
+      "sample_id": "ksdd2_test_20295",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 6,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 297,
+      "sample_id": "ksdd2_test_20297",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 319,
+      "sample_id": "ksdd2_test_20319",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 334,
+      "sample_id": "ksdd2_test_20334",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 378,
+      "sample_id": "ksdd2_test_20378",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 392,
+      "sample_id": "ksdd2_test_20392",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 403,
+      "sample_id": "ksdd2_test_20403",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 6,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 416,
+      "sample_id": "ksdd2_test_20416",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 426,
+      "sample_id": "ksdd2_test_20426",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 428,
+      "sample_id": "ksdd2_test_20428",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 434,
+      "sample_id": "ksdd2_test_20434",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 439,
+      "sample_id": "ksdd2_test_20439",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 452,
+      "sample_id": "ksdd2_test_20452",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 457,
+      "sample_id": "ksdd2_test_20457",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 465,
+      "sample_id": "ksdd2_test_20465",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 486,
+      "sample_id": "ksdd2_test_20486",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 487,
+      "sample_id": "ksdd2_test_20487",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 502,
+      "sample_id": "ksdd2_test_20502",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 517,
+      "sample_id": "ksdd2_test_20517",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 523,
+      "sample_id": "ksdd2_test_20523",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 535,
+      "sample_id": "ksdd2_test_20535",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 543,
+      "sample_id": "ksdd2_test_20543",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 544,
+      "sample_id": "ksdd2_test_20544",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 546,
+      "sample_id": "ksdd2_test_20546",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 561,
+      "sample_id": "ksdd2_test_20561",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 564,
+      "sample_id": "ksdd2_test_20564",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 587,
+      "sample_id": "ksdd2_test_20587",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 599,
+      "sample_id": "ksdd2_test_20599",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 600,
+      "sample_id": "ksdd2_test_20600",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 624,
+      "sample_id": "ksdd2_test_20624",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 625,
+      "sample_id": "ksdd2_test_20625",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 632,
+      "sample_id": "ksdd2_test_20632",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 640,
+      "sample_id": "ksdd2_test_20640",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 646,
+      "sample_id": "ksdd2_test_20646",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 660,
+      "sample_id": "ksdd2_test_20660",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 665,
+      "sample_id": "ksdd2_test_20665",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 667,
+      "sample_id": "ksdd2_test_20667",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 669,
+      "sample_id": "ksdd2_test_20669",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 671,
+      "sample_id": "ksdd2_test_20671",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 672,
+      "sample_id": "ksdd2_test_20672",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 682,
+      "sample_id": "ksdd2_test_20682",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 685,
+      "sample_id": "ksdd2_test_20685",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 724,
+      "sample_id": "ksdd2_test_20724",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 738,
+      "sample_id": "ksdd2_test_20738",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 744,
+      "sample_id": "ksdd2_test_20744",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 747,
+      "sample_id": "ksdd2_test_20747",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 754,
+      "sample_id": "ksdd2_test_20754",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 3,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 765,
+      "sample_id": "ksdd2_test_20765",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 772,
+      "sample_id": "ksdd2_test_20772",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 784,
+      "sample_id": "ksdd2_test_20784",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 785,
+      "sample_id": "ksdd2_test_20785",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 801,
+      "sample_id": "ksdd2_test_20801",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 8,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 804,
+      "sample_id": "ksdd2_test_20804",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 816,
+      "sample_id": "ksdd2_test_20816",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 821,
+      "sample_id": "ksdd2_test_20821",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 827,
+      "sample_id": "ksdd2_test_20827",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 829,
+      "sample_id": "ksdd2_test_20829",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 834,
+      "sample_id": "ksdd2_test_20834",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 848,
+      "sample_id": "ksdd2_test_20848",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 857,
+      "sample_id": "ksdd2_test_20857",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 870,
+      "sample_id": "ksdd2_test_20870",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 881,
+      "sample_id": "ksdd2_test_20881",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 882,
+      "sample_id": "ksdd2_test_20882",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 884,
+      "sample_id": "ksdd2_test_20884",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 891,
+      "sample_id": "ksdd2_test_20891",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 892,
+      "sample_id": "ksdd2_test_20892",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 895,
+      "sample_id": "ksdd2_test_20895",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 902,
+      "sample_id": "ksdd2_test_20902",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 8,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "sample_index": 912,
+      "sample_id": "ksdd2_test_20912",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 922,
+      "sample_id": "ksdd2_test_20922",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 941,
+      "sample_id": "ksdd2_test_20941",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 942,
+      "sample_id": "ksdd2_test_20942",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 952,
+      "sample_id": "ksdd2_test_20952",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 5,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 956,
+      "sample_id": "ksdd2_test_20956",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 959,
+      "sample_id": "ksdd2_test_20959",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 969,
+      "sample_id": "ksdd2_test_20969",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "ppo_v1_lam0.03_seed42": [
+    {
+      "sample_index": 42,
+      "sample_id": "ksdd2_test_20042",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 56,
+      "sample_id": "ksdd2_test_20056",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 68,
+      "sample_id": "ksdd2_test_20068",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 84,
+      "sample_id": "ksdd2_test_20084",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 95,
+      "sample_id": "ksdd2_test_20095",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 99,
+      "sample_id": "ksdd2_test_20099",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 117,
+      "sample_id": "ksdd2_test_20117",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 118,
+      "sample_id": "ksdd2_test_20118",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 121,
+      "sample_id": "ksdd2_test_20121",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 125,
+      "sample_id": "ksdd2_test_20125",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 129,
+      "sample_id": "ksdd2_test_20129",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 130,
+      "sample_id": "ksdd2_test_20130",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 139,
+      "sample_id": "ksdd2_test_20139",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 141,
+      "sample_id": "ksdd2_test_20141",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 142,
+      "sample_id": "ksdd2_test_20142",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 155,
+      "sample_id": "ksdd2_test_20155",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 158,
+      "sample_id": "ksdd2_test_20158",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 159,
+      "sample_id": "ksdd2_test_20159",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 172,
+      "sample_id": "ksdd2_test_20172",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 175,
+      "sample_id": "ksdd2_test_20175",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 177,
+      "sample_id": "ksdd2_test_20177",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 190,
+      "sample_id": "ksdd2_test_20190",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 193,
+      "sample_id": "ksdd2_test_20193",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 3,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 204,
+      "sample_id": "ksdd2_test_20204",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 209,
+      "sample_id": "ksdd2_test_20209",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 217,
+      "sample_id": "ksdd2_test_20217",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 228,
+      "sample_id": "ksdd2_test_20228",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 231,
+      "sample_id": "ksdd2_test_20231",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 236,
+      "sample_id": "ksdd2_test_20236",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 246,
+      "sample_id": "ksdd2_test_20246",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 259,
+      "sample_id": "ksdd2_test_20259",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 264,
+      "sample_id": "ksdd2_test_20264",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 275,
+      "sample_id": "ksdd2_test_20275",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 281,
+      "sample_id": "ksdd2_test_20281",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 295,
+      "sample_id": "ksdd2_test_20295",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 297,
+      "sample_id": "ksdd2_test_20297",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 319,
+      "sample_id": "ksdd2_test_20319",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 334,
+      "sample_id": "ksdd2_test_20334",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 378,
+      "sample_id": "ksdd2_test_20378",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 392,
+      "sample_id": "ksdd2_test_20392",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 403,
+      "sample_id": "ksdd2_test_20403",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 416,
+      "sample_id": "ksdd2_test_20416",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 7,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 426,
+      "sample_id": "ksdd2_test_20426",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 428,
+      "sample_id": "ksdd2_test_20428",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 434,
+      "sample_id": "ksdd2_test_20434",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 439,
+      "sample_id": "ksdd2_test_20439",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 452,
+      "sample_id": "ksdd2_test_20452",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 457,
+      "sample_id": "ksdd2_test_20457",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 465,
+      "sample_id": "ksdd2_test_20465",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 486,
+      "sample_id": "ksdd2_test_20486",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 487,
+      "sample_id": "ksdd2_test_20487",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 502,
+      "sample_id": "ksdd2_test_20502",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 517,
+      "sample_id": "ksdd2_test_20517",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 523,
+      "sample_id": "ksdd2_test_20523",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 535,
+      "sample_id": "ksdd2_test_20535",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 543,
+      "sample_id": "ksdd2_test_20543",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 544,
+      "sample_id": "ksdd2_test_20544",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 546,
+      "sample_id": "ksdd2_test_20546",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 561,
+      "sample_id": "ksdd2_test_20561",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 564,
+      "sample_id": "ksdd2_test_20564",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 587,
+      "sample_id": "ksdd2_test_20587",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 599,
+      "sample_id": "ksdd2_test_20599",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 600,
+      "sample_id": "ksdd2_test_20600",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 624,
+      "sample_id": "ksdd2_test_20624",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 625,
+      "sample_id": "ksdd2_test_20625",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 632,
+      "sample_id": "ksdd2_test_20632",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 640,
+      "sample_id": "ksdd2_test_20640",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 646,
+      "sample_id": "ksdd2_test_20646",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 660,
+      "sample_id": "ksdd2_test_20660",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 4,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "sample_index": 665,
+      "sample_id": "ksdd2_test_20665",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 667,
+      "sample_id": "ksdd2_test_20667",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 669,
+      "sample_id": "ksdd2_test_20669",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 671,
+      "sample_id": "ksdd2_test_20671",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 672,
+      "sample_id": "ksdd2_test_20672",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 682,
+      "sample_id": "ksdd2_test_20682",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 685,
+      "sample_id": "ksdd2_test_20685",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 724,
+      "sample_id": "ksdd2_test_20724",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 738,
+      "sample_id": "ksdd2_test_20738",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 744,
+      "sample_id": "ksdd2_test_20744",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 747,
+      "sample_id": "ksdd2_test_20747",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 754,
+      "sample_id": "ksdd2_test_20754",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 765,
+      "sample_id": "ksdd2_test_20765",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 772,
+      "sample_id": "ksdd2_test_20772",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 784,
+      "sample_id": "ksdd2_test_20784",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 785,
+      "sample_id": "ksdd2_test_20785",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 801,
+      "sample_id": "ksdd2_test_20801",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 804,
+      "sample_id": "ksdd2_test_20804",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 816,
+      "sample_id": "ksdd2_test_20816",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 821,
+      "sample_id": "ksdd2_test_20821",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 827,
+      "sample_id": "ksdd2_test_20827",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 829,
+      "sample_id": "ksdd2_test_20829",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 834,
+      "sample_id": "ksdd2_test_20834",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 1,
+      "glimpse_history": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 848,
+      "sample_id": "ksdd2_test_20848",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 857,
+      "sample_id": "ksdd2_test_20857",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 870,
+      "sample_id": "ksdd2_test_20870",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 881,
+      "sample_id": "ksdd2_test_20881",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 882,
+      "sample_id": "ksdd2_test_20882",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 1,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 884,
+      "sample_id": "ksdd2_test_20884",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 891,
+      "sample_id": "ksdd2_test_20891",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 892,
+      "sample_id": "ksdd2_test_20892",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 895,
+      "sample_id": "ksdd2_test_20895",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 902,
+      "sample_id": "ksdd2_test_20902",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 912,
+      "sample_id": "ksdd2_test_20912",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 922,
+      "sample_id": "ksdd2_test_20922",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 941,
+      "sample_id": "ksdd2_test_20941",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 942,
+      "sample_id": "ksdd2_test_20942",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 952,
+      "sample_id": "ksdd2_test_20952",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "sample_index": 956,
+      "sample_id": "ksdd2_test_20956",
+      "y_img": 1,
+      "pred_label": 1,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    },
+    {
+      "sample_index": 959,
+      "sample_id": "ksdd2_test_20959",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 2,
+      "has_hit_defect": 0,
+      "glimpse_history": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sample_index": 969,
+      "sample_id": "ksdd2_test_20969",
+      "y_img": 1,
+      "pred_label": 0,
+      "glimpses": 0,
+      "has_hit_defect": 0,
+      "glimpse_history": []
+    }
+  ]
+}

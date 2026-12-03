@@ -1,0 +1,33 @@
+{
+  "model_key": "ddqn_tuned_lam0.05_seed42",
+  "examples": [
+    {
+      "tag": "Success (TP)",
+      "sample_id": "ksdd2_test_20118",
+      "steps": 1,
+      "decision": "DECLARE_DEFECT",
+      "hit": 1
+    },
+    {
+      "tag": "Success (TP)",
+      "sample_id": "ksdd2_test_20095",
+      "steps": 2,
+      "decision": "DECLARE_DEFECT",
+      "hit": 1
+    },
+    {
+      "tag": "Success (TP)",
+      "sample_id": "ksdd2_test_20378",
+      "steps": 4,
+      "decision": "DECLARE_DEFECT",
+      "hit": 1
+    },
+    {
+      "tag": "Failure (FN)",
+      "sample_id": "ksdd2_test_20139",
+      "steps": 5,
+      "decision": "DECLARE_GOOD",
+      "hit": 0
+    }
+  ]
+}

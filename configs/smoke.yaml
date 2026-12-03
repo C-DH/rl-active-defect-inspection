@@ -1,0 +1,87 @@
+# Isolated Synthetic Smoke Test Configuration (Never overwrites production data/processed or results/)
+project:
+  name: "Cost-Aware Active Visual Defect Inspection RL (Smoke)"
+  seed: 42
+  seeds: [42, 43]
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed_smoke"
+  ksdd2_dirname: "KolektorSDD2"
+  img_height: 512
+  img_width: 256
+  global_height: 64
+  global_width: 32
+  patch_size: 64
+  grid_rows: 8
+  grid_cols: 4
+  patch_defect_pixel_threshold: 16
+  val_ratio: 0.15
+  split_seed: 42
+  use_synthetic_smoke: true
+  synthetic_train_total: 120
+  synthetic_test_total: 60
+  synthetic_defect_ratio: 0.20
+
+stage1:
+  batch_size: 32
+  patch_batch_size: 128
+  epochs: 5
+  lr: 0.001
+  weight_decay: 0.0001
+  global_grid_loss_weight: 0.5
+  num_workers: 0
+
+env:
+  max_glimpses: 8
+  defect_sample_prob: 0.35
+  lambda_cost: 0.03
+  beta_shaping: 0.2
+  reward_mode: "shaped"
+  use_global_spatial_map: true
+  rewards:
+    tp: 1.2
+    tn: 1.0
+    fp: -1.0
+    fn: -1.2
+
+rl:
+  gamma: 0.99
+  ddqn:
+    episodes: 200
+    batch_size: 64
+    lr: 0.0003
+    buffer_capacity: 10000
+    learning_starts: 100
+    train_freq: 4
+    target_update_freq: 100
+    eps_start: 1.0
+    eps_end: 0.05
+    eps_decay_episodes: 150
+    eval_interval: 100
+    grad_clip: 5.0
+  ppo:
+    episodes: 200
+    rollout_steps: 128
+    update_epochs: 4
+    minibatch_size: 64
+    lr: 0.0003
+    gae_lambda: 0.95
+    clip_eps: 0.2
+    vf_coef: 0.5
+    ent_coef: 0.02
+    max_grad_norm: 0.5
+    eval_interval: 100
+
+evaluation:
+  warmup_iters: 5
+  val_recall_constraint: 0.80
+
+experiments:
+  lambdas: [0.0, 0.03, 0.10]
+  heuristic_budgets: [1, 2, 4, 8]
+
+paths:
+  checkpoints_dir: "results/smoke/checkpoints"
+  logs_dir: "results/smoke/logs"
+  figures_dir: "results/smoke/figures"

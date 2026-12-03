@@ -1,0 +1,36 @@
+# Python / Pytest caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.hypothesis/
+
+# Large raw/processed datasets (reproducible via scripts/prepare_data.py)
+data/raw/
+data/processed/
+data/processed_smoke/
+
+# Large model checkpoints (upload best weights via GitHub Releases / Drive link in README)
+results/checkpoints/*.pt
+results/backup_a100_v1/
+results/archive_pre_clean/
+results/smoke/
+_github_upload/
+_release_checkpoints/
+
+# Local notes / scratch / course handout
+conversation_transcript.txt
+project_handout.pdf
+HANDOFF_FOR_CODEX.md
+CODEX_RESPONSE_ROUND2.md
+CODEX_RESPONSE_ROUND3.md
+CODEX_RESPONSE_ROUND4.md
+REPORT_PPT_OUTLINE.md
+RL_PROJECT_CROSS_REVIEW.md
+RL_PROJECT_CROSS_REVIEW_ROUND2.md
+RL_PROJECT_CROSS_REVIEW_ROUND3.md
+RL_PROJECT_CROSS_REVIEW_ROUND4.md
+최종.md
+최초 설계.md
+.DS_Store
+Thumbs.db

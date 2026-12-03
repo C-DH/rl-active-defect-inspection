@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "cpu_model": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_num_threads": 4,
+  "omp_num_threads": "4",
+  "warmup_iters": 10,
+  "batch_size": 1,
+  "n_test_samples": 1004,
+  "rl_checkpoint_count": 35,
+  "config": "configs/default.yaml",
+  "command": "scripts/evaluate.py --config configs/default.yaml --device cpu --warmup_iters 10"
+}
